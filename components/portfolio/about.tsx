@@ -54,7 +54,7 @@ export function AboutSection() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.03, duration: 0.3 }}
-                  className={`cursor-default ${theme.chip}`}
+                  className={`cursor-default ${theme.techChip}`}
                 >
                   {skill}
                 </motion.span>

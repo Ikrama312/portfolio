@@ -20,15 +20,25 @@ export function ProjectsSection() {
           {projects.map((project, index) => {
             const styles = accentStyles[project.accent]
             const Icon = project.icon
+            const Card = project.url ? motion.a : motion.article
+            const cardProps = project.url
+              ? {
+                  href: project.url,
+                  target: "_blank",
+                  rel: "noopener noreferrer",
+                  "aria-label": `Open ${project.title} in a new tab`,
+                }
+              : {}
 
             return (
-              <motion.article
+              <Card
                 key={project.title}
+                {...cardProps}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className={`group relative cursor-default overflow-hidden ${theme.card} p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl ${styles.border} ${styles.glow}`}
+                className={`group relative block overflow-hidden ${theme.card} p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl ${styles.border} ${styles.glow} ${project.url ? "cursor-pointer" : "cursor-default"}`}
               >
                 <div className={`absolute inset-0 bg-gradient-to-br ${styles.gradient} opacity-0 transition-opacity duration-300 group-hover:opacity-[0.06] dark:group-hover:opacity-[0.04]`} />
 
@@ -57,10 +67,12 @@ export function ProjectsSection() {
                   </div>
                 </div>
 
-                <div className="absolute right-4 top-4 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                  <ArrowUpRight className={`h-4 w-4 ${theme.accent}`} />
-                </div>
-              </motion.article>
+                {project.url && (
+                  <div className="absolute right-4 top-4 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                    <ArrowUpRight className={`h-4 w-4 ${theme.accent}`} />
+                  </div>
+                )}
+              </Card>
             )
           })}
         </div>

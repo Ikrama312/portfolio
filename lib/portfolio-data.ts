@@ -11,7 +11,7 @@ import {
   Users,
   Wallet,
   type LucideIcon,
-} from "lucide-react"
+} from "lucide-react";
 
 export const profile = {
   name: "Muhammad Ikrama",
@@ -27,14 +27,14 @@ export const profile = {
   photo: "/profile-photo.png",
   summary:
     "Lead Software Engineer with 8+ years building scalable web apps in React.js, Node.js, and TypeScript. Integrates AI dev tools (Claude Code, Cursor, @pdlc/forge) to ship faster and cleaner. Delivered 300%+ performance gains and 40% fewer bugs across healthcare and fintech. Leads teams, modernizes legacy systems, and drives engineering excellence.",
-}
+};
 
 export const stats = [
   { value: "8+", label: "Years Experience" },
   { value: "300%+", label: "Performance Gains" },
   { value: "116K+", label: "Orders Processed" },
   { value: "40%", label: "Fewer Bugs" },
-]
+];
 
 export const competencies = [
   "React.js",
@@ -55,16 +55,16 @@ export const competencies = [
   "System Architecture",
   "Team Leadership",
   "Performance Optimization",
-]
+];
 
 export type Experience = {
-  title: string
-  company: string
-  location: string
-  period: string
-  highlights: string[]
-  accent: "emerald" | "cyan" | "amber" | "violet"
-}
+  title: string;
+  company: string;
+  location: string;
+  period: string;
+  highlights: string[];
+  accent: "emerald" | "cyan" | "amber" | "violet";
+};
 
 export const experiences: Experience[] = [
   {
@@ -112,17 +112,18 @@ export const experiences: Experience[] = [
       "Built online learning platform (React.js + Node.js), improving uptime 50%, user engagement 40%, and retention 20%.",
     ],
   },
-]
+];
 
 export type Project = {
-  title: string
-  category: string
-  role: string
-  description: string
-  technologies: string[]
-  icon: LucideIcon
-  accent: "emerald" | "cyan" | "amber" | "violet" | "rose"
-}
+  title: string;
+  category: string;
+  role: string;
+  description: string;
+  technologies: string[];
+  icon: LucideIcon;
+  accent: "emerald" | "cyan" | "amber" | "violet" | "rose";
+  url?: string;
+};
 
 export const projects: Project[] = [
   {
@@ -134,6 +135,7 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Socket.io", "Twilio", "RBAC"],
     icon: HeartPulse,
     accent: "emerald",
+    url: "https://www.luminatemed.com/",
   },
   {
     title: "BaadMay",
@@ -144,6 +146,7 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Node.js", "Payment APIs"],
     icon: Wallet,
     accent: "cyan",
+    url: "https://baadmay.com/index.html",
   },
   {
     title: "Wander App",
@@ -159,9 +162,8 @@ export const projects: Project[] = [
     title: "Lottery Platform",
     category: "Gaming & Admin",
     role: "Full-Stack Dev",
-    description:
-      "Scratch cards, draws, schedulers with @pdlc/forge scaffolding — 35% less admin workload.",
-    technologies: ["React", "TypeScript", "AWS Serverless", "@pdlc/forge"],
+    description: "Scratch cards, draws, schedulers — 35% less admin workload.",
+    technologies: ["React", "TypeScript", "AWS Serverless"],
     icon: Sparkles,
     accent: "violet",
   },
@@ -174,28 +176,45 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "GraphQL", "Socket.io"],
     icon: Users,
     accent: "rose",
+    url: "https://curenta.com/",
   },
-]
+];
 
 export type SkillCategory = {
-  title: string
-  icon: LucideIcon
-  skills: string[]
-  accent: "emerald" | "cyan" | "amber" | "violet"
-}
+  title: string;
+  icon: LucideIcon;
+  skills: string[];
+  accent: "emerald" | "cyan" | "amber" | "violet";
+};
 
 export const skillCategories: SkillCategory[] = [
   {
     title: "Languages & Frontend",
     icon: Code2,
     accent: "emerald",
-    skills: ["JavaScript (ES2023+)", "TypeScript", "React.js", "Next.js", "Redux", "Tailwind CSS", "Bootstrap"],
+    skills: [
+      "JavaScript (ES2023+)",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Redux",
+      "Tailwind CSS",
+      "Bootstrap",
+    ],
   },
   {
     title: "Backend & APIs",
     icon: Database,
     accent: "cyan",
-    skills: ["Node.js", "GraphQL", "REST APIs", "Web3", "Express.js", "Socket.io", "WebSockets"],
+    skills: [
+      "Node.js",
+      "GraphQL",
+      "REST APIs",
+      "Web3",
+      "Express.js",
+      "Socket.io",
+      "WebSockets",
+    ],
   },
   {
     title: "AI Dev Tools",
@@ -207,7 +226,15 @@ export const skillCategories: SkillCategory[] = [
     title: "Cloud & DevOps",
     icon: Cloud,
     accent: "amber",
-    skills: ["AWS Serverless", "S3", "API Gateway", "CloudWatch", "CI/CD", "Git", "GitHub Actions"],
+    skills: [
+      "AWS Serverless",
+      "S3",
+      "API Gateway",
+      "CloudWatch",
+      "CI/CD",
+      "Git",
+      "GitHub Actions",
+    ],
   },
   {
     title: "Database & Real-Time",
@@ -219,21 +246,27 @@ export const skillCategories: SkillCategory[] = [
     title: "Leadership & Process",
     icon: Rocket,
     accent: "cyan",
-    skills: ["Technical Leadership", "Agile/Scrum", "Code Review", "Developer Mentoring", "System Architecture"],
+    skills: [
+      "Technical Leadership",
+      "Agile/Scrum",
+      "Code Review",
+      "Developer Mentoring",
+      "System Architecture",
+    ],
   },
-]
+];
 
 export const education = {
   degree: "BS, Computer Science",
   school: "Comsats University of Information Technology",
   location: "Islamabad, Pakistan",
   period: "2014 – 2018",
-}
+};
 
 export const languages = [
   { name: "Urdu", level: "Native" },
   { name: "English", level: "Fluent" },
-]
+];
 
 export const navLinks = [
   { href: "#about", label: "About" },
@@ -241,7 +274,7 @@ export const navLinks = [
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
-]
+];
 
 export const accentStyles = {
   emerald: {
@@ -255,7 +288,8 @@ export const accentStyles = {
   },
   cyan: {
     dot: "bg-cyan-600 dark:bg-cyan-400",
-    badge: "bg-cyan-50 text-cyan-800 border-cyan-200 dark:bg-cyan-500/15 dark:text-cyan-400 dark:border-cyan-500/30",
+    badge:
+      "bg-cyan-50 text-cyan-800 border-cyan-200 dark:bg-cyan-500/15 dark:text-cyan-400 dark:border-cyan-500/30",
     gradient: "from-cyan-500 to-blue-500",
     icon: "bg-cyan-100 text-cyan-700 dark:bg-cyan-500/15 dark:text-cyan-400",
     border: "hover:border-cyan-500/50 dark:hover:border-cyan-500/40",
@@ -263,7 +297,8 @@ export const accentStyles = {
   },
   amber: {
     dot: "bg-amber-600 dark:bg-amber-400",
-    badge: "bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-500/15 dark:text-amber-400 dark:border-amber-500/30",
+    badge:
+      "bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-500/15 dark:text-amber-400 dark:border-amber-500/30",
     gradient: "from-amber-500 to-orange-500",
     icon: "bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-400",
     border: "hover:border-amber-500/50 dark:hover:border-amber-500/40",
@@ -271,7 +306,8 @@ export const accentStyles = {
   },
   violet: {
     dot: "bg-violet-600 dark:bg-violet-400",
-    badge: "bg-violet-50 text-violet-800 border-violet-200 dark:bg-violet-500/15 dark:text-violet-400 dark:border-violet-500/30",
+    badge:
+      "bg-violet-50 text-violet-800 border-violet-200 dark:bg-violet-500/15 dark:text-violet-400 dark:border-violet-500/30",
     gradient: "from-violet-500 to-purple-500",
     icon: "bg-violet-100 text-violet-700 dark:bg-violet-500/15 dark:text-violet-400",
     border: "hover:border-violet-500/50 dark:hover:border-violet-500/40",
@@ -279,10 +315,11 @@ export const accentStyles = {
   },
   rose: {
     dot: "bg-rose-600 dark:bg-rose-400",
-    badge: "bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-500/15 dark:text-rose-400 dark:border-rose-500/30",
+    badge:
+      "bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-500/15 dark:text-rose-400 dark:border-rose-500/30",
     gradient: "from-rose-500 to-pink-500",
     icon: "bg-rose-100 text-rose-700 dark:bg-rose-500/15 dark:text-rose-400",
     border: "hover:border-rose-500/50 dark:hover:border-rose-500/40",
     glow: "group-hover:shadow-rose-500/15 dark:group-hover:shadow-rose-500/10",
   },
-} as const
+} as const;
