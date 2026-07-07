@@ -5,7 +5,7 @@ export const theme = {
   card: "rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/60",
   cardMuted: "rounded-2xl border border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-slate-900/50",
   chip:
-    "rounded-lg border border-slate-200 bg-slate-100 px-3 py-1.5 text-sm text-slate-700 transition-colors duration-200 hover:border-emerald-500/60 hover:text-emerald-800 dark:border-slate-700/60 dark:bg-slate-800/60 dark:text-slate-300 dark:hover:border-emerald-500/40 dark:hover:text-emerald-400",
+    "rounded-lg border border-slate-200 bg-slate-100 px-3 py-1.5 text-sm text-slate-700 transition-colors duration-200 hover:border-emerald-500/60 hover:text-emerald-800 dark:border-slate-700/60 dark:bg-slate-800/80 dark:text-slate-400 dark:hover:border-emerald-500/40 dark:hover:text-emerald-300",
   techChip:
     "rounded-md border border-slate-200 bg-slate-100 px-2.5 py-1 text-xs text-slate-600 transition-colors duration-200 dark:border-slate-700/60 dark:bg-slate-800/80 dark:text-slate-400 dark:group-hover:text-slate-300",
   badge:
