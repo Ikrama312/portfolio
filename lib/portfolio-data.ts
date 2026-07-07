@@ -24,8 +24,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/ikrama-ansari",
   github: "https://github.com/Ikrama312",
   upwork: "https://www.upwork.com/freelancers/~01d8c4168d8ee750bc",
-  photo:
-    "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Ikrama-wA0x5QENOTJP7AvZnGuMwh1j9DFIn3.png",
+  photo: "/profile-photo.png",
   summary:
     "Lead Software Engineer with 8+ years building scalable web apps in React.js, Node.js, and TypeScript. Integrates AI dev tools (Claude Code, Cursor, @pdlc/forge) to ship faster and cleaner. Delivered 300%+ performance gains and 40% fewer bugs across healthcare and fintech. Leads teams, modernizes legacy systems, and drives engineering excellence.",
 }
